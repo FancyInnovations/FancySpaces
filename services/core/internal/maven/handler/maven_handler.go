@@ -42,8 +42,8 @@ type Configuration struct {
 
 func New(cfg Configuration) *Handler {
 	downloadRatelimit := ratelimit.NewService(ratelimit.Configuration{
-		TokensPerSecond: 1,
-		MaxTokens:       5,
+		TokensPerSecond: 3,
+		MaxTokens:       15,
 	})
 
 	return &Handler{
